@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qianchuan-daily-report"
+version = "1.0.0"
+description = "千川投流日报：计划数据 CSV 进，四象限分层 + 异常诊断 + 三段式日报出"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "唐瑞 (Tang Rui)" }]
+keywords = ["qianchuan", "douyin", "advertising", "daily-report", "analytics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+qc-report = "qc_report.cli:main"
+
+[tool.setuptools]
+packages = ["qc_report"]

@@ -1,5 +1,7 @@
 # 千川投流日报生成器
 
+[![CI](https://github.com/19X19BTR/qianchuan-daily-report/actions/workflows/ci.yml/badge.svg)](https://github.com/19X19BTR/qianchuan-daily-report/actions/workflows/ci.yml)
+
 每天导一次千川计划数据，一条命令出一份**能直接粘进钉钉的三段式日报**：今日数据 → 异常与归因 → 明日动作。
 
 区别在于：它不是把数字排个表格，而是**按规则给你判断**——哪些计划该关、哪些该加预算、哪些异常是「花钱不出单」。
